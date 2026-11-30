@@ -1,5 +1,9 @@
 # Проверка настройки цели №20 / Goal setup verification for #20
 
+> Исторический отчёт о ревизии `40b4a1ee4d2ef8cb9028c1121a6e5b2894116ed5`. После прогона инструкция модели и правила черновика изменились, поэтому о текущем поведении отчёт не говорит. Действующая проверка описана в навыке [verify-interview-sensei](../.agents/skills/verify-interview-sensei/SKILL.md).
+>
+> Historical report for revision `40b4a1ee4d2ef8cb9028c1121a6e5b2894116ed5`. The model instruction and draft rules changed after the run, so the report says nothing about current behaviour. The current verification is described in the [verify-interview-sensei](../.agents/skills/verify-interview-sensei/SKILL.md) skill.
+
 ## Живой прогон
 
 Проверено 25 ноября 2026 года на macOS arm64 на ревизии `40b4a1ee4d2ef8cb9028c1121a6e5b2894116ed5`. Ollama 0.40.18 запустил `qwen3:4b` с дайджестом `359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7`. В журнале Ollama включён локальный режим (`Ollama cloud disabled: true`). [Инструкция для стандартных портов](../README.md#настройка-цели-с-локальной-моделью)

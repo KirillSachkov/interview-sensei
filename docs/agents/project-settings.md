@@ -32,4 +32,4 @@
 
 ## Read by every skill: rules kept from the project
 
-- After the owner approves a delivered head, in the PR or in a message, merge it with `gh pr merge <number> --squash --delete-branch --match-head-commit <approved-sha>`. A changed head needs a new approval. Green CI, an agent's review and an implementation start are not approvals. Record where the owner approved and the full SHA.
+- After the owner approves a delivered head, in the PR or in a message, merge it with `gh pr merge <number> --squash --delete-branch --match-head-commit <approved-sha>`. A changed head needs a new approval. Green CI, an agent's review and an implementation start are not approvals. Before merging, record in a PR comment where the owner approved and the full approved SHA. The comment records an approval and never replaces one.
