@@ -38,4 +38,4 @@ export OLLAMA_HOST="$(docker network inspect bridge --format '{{(index .IPAM.Con
 
 Open <http://localhost:3000>. Enter “хочу на middle Go”, then “в России” and “да, только senior”. Reload the page to see proposal version 2 and the dialogue history. The API uses the configured local Ollama instance for replies. This run works without an AITUNNEL key.
 
-To update the [goal setup map](docs/goal-setup-graph.md), run `pnpm build && pnpm goal-setup:map`. `pnpm check` compares the map with the executable graph and exercises the dialogue with controlled replies. See the [verification for issue #20](docs/goal-setup-verification.md) for commands and observations from the live run.
+To update the [goal setup map](docs/goal-setup-graph.md), run `pnpm build && pnpm goal-setup:map`. `pnpm check` compares the map with the executable graph and exercises the dialogue with controlled replies. The [historical report for issue #20](docs/goal-setup-verification.md) keeps the commands and observations from the live run on revision `40b4a1e`.

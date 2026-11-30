@@ -11,7 +11,7 @@ missing from the table is a question for the owner; add the answer as a new row.
 | The queue and recovery after a break | the service's public operations with a controlled model | Vitest integration: break at a set point, restart the handler, compare the visible status, the published scenario and the number of paid calls | the queue library |
 | A path the candidate walks in the browser | the running application | Playwright end to end, including a restart of the API on the same database | visual styling |
 | Module boundaries, types, code rules | `pnpm check` | static rules, with one passing example and one expected diagnostic per rule | — |
-| The meaning of a model's replies and the fit of its sources | a live run through AITUNNEL, started on purpose | recorded run, judged by the owner or a subject specialist | never part of `pnpm check` |
+| The meaning of a model's replies and the fit of its sources | a live run, started on purpose: local Ollama until #22 connects AITUNNEL, then AITUNNEL | recorded run, judged by the owner or a subject specialist | never part of `pnpm check` |
 | Documentation and agent instructions | `git diff --check`, and the Standards review for English and Russian parity | structural check and review | wording |
 
 Data and services tests may use: synthetic data only; a real PostgreSQL in a container; a controlled model with set answers. The AITUNNEL secret is used only in live runs the owner starts.

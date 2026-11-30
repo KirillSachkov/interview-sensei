@@ -1,6 +1,6 @@
 # Interview Sensei
 
-Before designing the first release, read the product brief in the [Wayfinder map](https://github.com/KirillSachkov/interview-sensei/issues/1).
+Before designing the first release, read its [specification](https://github.com/KirillSachkov/interview-sensei/issues/13); for stage 1, also the [stage specification](https://github.com/KirillSachkov/interview-sensei/issues/14).
 
 ## Language
 
@@ -32,3 +32,7 @@ Implement in a worktree of the task, never on `main` of the main checkout. The b
 ### Testing
 
 Take the seam from `docs/agents/testing.md`; for a kind of change it lacks, ask the owner once and add the row.
+
+### Owner corrections
+
+When the owner points out an error in the work, follow `docs/agents/owner-corrections.md`.

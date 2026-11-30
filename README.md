@@ -38,4 +38,4 @@ export OLLAMA_HOST="$(docker network inspect bridge --format '{{(index .IPAM.Con
 
 Открой <http://localhost:3000>. Напиши «хочу на middle Go», затем «в России» и «да, только senior». После обновления страницы увидишь предложение версии 2 и историю. Для ответов API использует указанный локальный Ollama. Ключ AITUNNEL для этого прогона не нужен.
 
-Чтобы обновить [карту настройки](docs/goal-setup-graph.md), выполни `pnpm build && pnpm goal-setup:map`. `pnpm check` сверяет карту с исполняемым графом и проверяет диалог с управляемыми ответами. Команды и наблюдения живого прогона записаны в [проверке задачи №20](docs/goal-setup-verification.md).
+Чтобы обновить [карту настройки](docs/goal-setup-graph.md), выполни `pnpm build && pnpm goal-setup:map`. `pnpm check` сверяет карту с исполняемым графом и проверяет диалог с управляемыми ответами. Команды и наблюдения живого прогона на ревизии `40b4a1e` сохранены в [историческом отчёте по задаче №20](docs/goal-setup-verification.md).
