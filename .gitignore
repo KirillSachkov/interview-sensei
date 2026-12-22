@@ -2,7 +2,6 @@
 __pycache__/
 *.pyc
 .scratch/
-.agents/skills-backups/
 .evidence/
 .factory/
 node_modules/
