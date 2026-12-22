@@ -9,6 +9,8 @@ Change the English and Russian versions of a document together.
 
 ## Agent skills
 
+`ask` may recommend an Agent Kit skill that is not installed here; name it and offer to add it.
+
 ### Issue tracker
 
 GitHub issues through `gh`. See `docs/agents/issue-tracker.md`.
