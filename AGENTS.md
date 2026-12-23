@@ -9,7 +9,9 @@ Change the English and Russian versions of a document together.
 
 ## Agent skills
 
-`ask` may recommend an Agent Kit skill that is not installed here; name it and offer to add it.
+Home manages shared copies through `skill-library`. Update Matt Pocock’s skills at [the source](https://github.com/mattpocock/skills) via the library. Keep project policy here. Use the project settings below for tracker and delivery questions. Stop after publishing tickets until assigned implementation.
+
+`ask` may recommend a skill that is not installed here; name it and offer to add it.
 
 ### Issue tracker
 
