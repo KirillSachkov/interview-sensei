@@ -1,7 +1,6 @@
 ---
 name: deliver
 description: "Lead an agreed ticket or spec through the project's pipeline until it waits for the owner."
-disable-model-invocation: true
 ---
 
 Lead the ticket or spec the user named through the tasks in `docs/agents/pipeline.toml`, from its current stage to a stage no task starts from. If the pipeline file is missing, say so and stop.
